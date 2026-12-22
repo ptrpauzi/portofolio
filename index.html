@@ -1,243 +1,317 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmad Pauzi - Freelance Web &amp; App Developer</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--ink:#0b1b2e;--blue:#2563eb;--text:#334155;--muted:#64748b;--line:#e5e9f0;--soft:#f6f8fb}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:68px}
-body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,27,46,.96);border-bottom:1px solid rgba(255,255,255,.08)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:16px}
-.brand{color:#fff;font-weight:800;text-decoration:none;letter-spacing:-.3px}
-.menu{display:flex;gap:28px;flex-wrap:wrap}
-.menu a{color:#b6c2d2;text-decoration:none;font-size:.875rem;font-weight:500}
-.menu a:hover{color:#fff}
-.hero{background:radial-gradient(circle at 85% 20%,#173a6b 0,var(--ink) 55%);color:#fff;padding:96px 0}
-.hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
-.hero img{grid-column:2;grid-row:1;width:300px;height:360px;object-fit:cover;border-radius:20px;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.hero .wrap>div{grid-column:1;grid-row:1}
-.eyebrow{display:inline-block;color:#93b8ff;background:rgba(37,99,235,.16);border:1px solid rgba(147,184,255,.25);border-radius:6px;padding:5px 12px;font-size:.75rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
-h1{font-size:3.25rem;line-height:1.15;letter-spacing:-1.5px;margin:20px 0 16px}
-.hero p.lead{color:#b6c2d2;font-size:1.05rem;max-width:540px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.btn{display:inline-block;padding:13px 26px;border-radius:8px;font-weight:700;font-size:.9rem;text-decoration:none;color:#fff;border:1px solid rgba(255,255,255,.28);transition:.2s}
-.btn:hover{background:rgba(255,255,255,.08)}
-.btn.primary{background:var(--blue);border-color:var(--blue)}
-.btn.primary:hover{background:#1d4ed8}
-section.block{padding:88px 0}
-section.alt{background:var(--soft)}
-h2{color:var(--ink);font-size:2rem;line-height:1.3;letter-spacing:-.8px}
-.sub{color:var(--muted);margin:6px 0 40px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;transition:.2s}
-.card:hover{border-color:#bcd0f7;box-shadow:0 12px 32px rgba(11,27,46,.08)}
-.num{display:block;color:var(--blue);font-weight:800;font-size:.8rem;letter-spacing:1px;margin-bottom:16px}
-h3{color:var(--ink);font-size:1.05rem;line-height:1.45;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.9rem}
-.row{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
-.year{color:var(--blue);font-weight:700;font-size:.875rem}
-.major{font-weight:600;font-size:.92rem}
-.desc{color:var(--muted);font-size:.9rem}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.tags span{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 11px;font-size:.76rem;font-weight:600}
-footer{background:var(--ink);color:#b6c2d2;padding:40px 0;font-size:.875rem}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
-footer a{color:#fff;text-decoration:none;font-weight:600;margin-right:24px}
-footer a:hover{color:#93b8ff}
-@media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr 220px;gap:32px}.hero img{width:220px;height:270px}h1{font-size:2.5rem}}
-@media(max-width:640px){
-.hero{padding:56px 0}.hero .wrap{grid-template-columns:1fr}.hero img{grid-column:1;width:180px;height:220px}.hero .wrap>div{grid-row:2}
-h1{font-size:2.1rem}.grid{grid-template-columns:1fr}section.block{padding:60px 0}.row{grid-template-columns:1fr;gap:6px}.menu{gap:16px}
-}
-.card.cta{background:var(--ink);border-color:var(--ink)}
-.cta h3{color:#fff}.card.cta p{color:#b6c2d2;margin-bottom:20px}
-#why .card:last-child{grid-column:span 2}
-@media(max-width:640px){#why .card:last-child{grid-column:auto}}
-@media(max-width:640px){.menu{width:100%;justify-content:space-between;gap:8px}.menu a{font-size:.8rem}}
-.hero .wrap>.photo{grid-column:2;grid-row:1;width:300px;height:360px;overflow:hidden;border-radius:20px;border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.hero .photo img{display:block;width:100%;height:100%;border:0;border-radius:0;box-shadow:none;object-fit:cover;object-position:50% 30%}
-@media(max-width:860px){.hero .wrap>.photo{width:220px;height:270px}}
-@media(max-width:640px){.hero .wrap>.photo{grid-column:1;width:180px;height:220px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad Pauzi - Freelance Web &amp; App Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== 1. Dasar ===== */
+    :root{--ink:#1f0608;--accent:#d90404;--accent-dark:#b00303;--text:#43383a;--muted:#7a6a6c;--muted-light:#e3c9ca;--line:#f0e4e4;--soft:#fdf6f6}
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:68px}
+    body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.7;-webkit-font-smoothing:antialiased}
+    h1{margin:20px 0 16px;font-size:3.25rem;line-height:1.15;letter-spacing:-1.5px}
+    h2{color:var(--ink);font-size:2rem;line-height:1.3;letter-spacing:-.8px}
+    h3{margin-bottom:8px;color:var(--ink);font-size:1.05rem;line-height:1.45}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+    /* ===== 2. Navigasi ===== */
+    nav{position:sticky;top:0;z-index:10;background:rgba(31,6,8,.96);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:16px;padding-bottom:16px}
+    .brand{color:#fff;font-weight:800;letter-spacing:-.3px;text-decoration:none}
+    .menu{display:flex;flex-wrap:wrap;gap:28px}
+    .menu a{color:var(--muted-light);font-size:.875rem;font-weight:500;text-decoration:none}
+    .menu a:hover{color:#fff}
+
+    /* ===== 3. Bagian utama ===== */
+    .hero{padding:96px 0;color:#fff;background:radial-gradient(circle at 85% 20%,#8f0a0a 0,var(--ink) 55%)}
+    .hero .wrap{display:grid;grid-template-columns:1fr 300px;gap:64px;align-items:center}
+    .photo{width:300px;height:360px;overflow:hidden;border:1px solid rgba(255,255,255,.14);border-radius:20px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+    .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+    .hero-text{grid-column:1;grid-row:1}
+    .hero .photo{grid-column:2;grid-row:1}
+    .eyebrow{display:inline-block;padding:5px 12px;color:#ff9d9d;background:rgba(217,4,4,.22);border:1px solid rgba(255,157,157,.3);border-radius:6px;font-size:.75rem;font-weight:700;letter-spacing:1.4px;text-transform:uppercase}
+    .lead{max-width:540px;color:var(--muted-light);font-size:1.05rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+    /* ===== 4. Tombol ===== */
+    .btn{display:inline-block;padding:13px 26px;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:8px;font-size:.9rem;font-weight:700;text-decoration:none;transition:.2s}
+    .btn:hover{background:rgba(255,255,255,.08)}
+    .btn.primary{background:var(--accent);border-color:var(--accent)}
+    .btn.primary:hover{background:var(--accent-dark)}
+
+    /* ===== 5. Bagian konten dan kartu ===== */
+    .block{padding:88px 0}
+    .block.alt{background:var(--soft)}
+    .sub{margin:6px 0 40px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{padding:28px;background:#fff;border:1px solid var(--line);border-radius:14px;transition:.2s}
+    .card:hover{border-color:#f5b5b5;box-shadow:0 12px 32px rgba(31,6,8,.08)}
+    .card p{color:var(--muted);font-size:.9rem}
+    .num{display:block;margin-bottom:16px;color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:1px}
+    .card.cta{background:var(--ink);border-color:var(--ink)}
+    .cta h3{color:#fff}
+    .cta p{margin-bottom:20px}
+    .card.cta p{color:var(--muted-light)}
+    #why .card:last-child{grid-column:span 2}
+
+    /* ===== 6. Pendidikan ===== */
+    .row{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+    .year{color:var(--accent);font-size:.875rem;font-weight:700}
+    .major{font-size:.92rem;font-weight:600}
+    .desc{color:var(--muted);font-size:.9rem}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+    .tags span{padding:4px 11px;background:#fff;border:1px solid var(--line);border-radius:6px;font-size:.76rem;font-weight:600}
+
+    /* ===== 7. Footer ===== */
+    footer{padding:40px 0;color:var(--muted-light);background:var(--ink);font-size:.875rem}
+    footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+    footer a{margin-right:24px;color:#fff;font-weight:600;text-decoration:none}
+    footer a:hover{color:#ff9d9d}
+
+    /* ===== 8. Tampilan tablet ===== */
+    @media (max-width:860px){
+      h1{font-size:2.5rem}
+      .hero .wrap{grid-template-columns:1fr 220px;gap:32px}
+      .photo{width:220px;height:270px}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+
+    /* ===== 9. Tampilan HP ===== */
+    @media (max-width:640px){
+      h1{font-size:2.1rem}
+      .menu{width:100%;justify-content:space-between;gap:8px}
+      .menu a{font-size:.8rem}
+      .hero{padding:56px 0}
+      .hero .wrap{grid-template-columns:1fr}
+      .hero .photo{grid-column:1;width:180px;height:220px}
+      .hero-text{grid-row:2}
+      .block{padding:60px 0}
+      .grid{grid-template-columns:1fr}
+      #why .card:last-child{grid-column:auto}
+      .row{grid-template-columns:1fr;gap:6px}
+    }
+
+    /* ===== 10. Menu garis tiga dan tombol ke atas ===== */
+    .burger{display:flex;flex-direction:column;justify-content:center;gap:5px;width:40px;height:40px;padding:8px;background:none;border:1px solid rgba(255,255,255,.2);border-radius:8px;cursor:pointer}
+    .burger span{height:2px;background:#fff;border-radius:2px}
+    nav .menu{display:none;position:absolute;top:100%;right:max(24px,calc((100% - 1032px) / 2));flex-direction:column;gap:0;width:220px;padding:8px;background:var(--ink);border:1px solid rgba(255,255,255,.12);border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+    nav .menu.open{display:flex}
+    nav .menu a{padding:10px 14px;border-radius:8px;font-size:.9rem}
+    nav .menu a:hover{background:rgba(255,255,255,.08)}
+    .to-top{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;justify-content:center;width:48px;height:48px;color:#fff;background:var(--accent);border-radius:50%;box-shadow:0 8px 20px rgba(0,0,0,.25);font-size:1.3rem;text-decoration:none;opacity:0;visibility:hidden;transition:.25s}
+    .to-top.show{opacity:1;visibility:visible}
+    footer{padding-bottom:88px}
+  </style>
 </head>
 <body>
 
-<nav>
-  <div class="wrap">
-    <a href="#home" class="brand">Ahmad Pauzi</a>
-    <div class="menu">
-      <a href="#services">Layanan</a>
-      <a href="#why">Keunggulan</a>
-      <a href="#experience">Pengalaman</a>
-      <a href="#education">Pendidikan</a>
-      <a href="#contact">Kontak</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero" id="home">
-  <div class="wrap">
-    <div class="photo"><img src="foto%20saya.jpeg" alt="Foto Ahmad Pauzi"></div>
-    <div>
-      <div class="eyebrow">Freelance Web &amp; App Developer</div>
-      <h1>Halo, Saya Ahmad Pauzi</h1>
-      <p class="lead">Saya seorang freelancer. Saya siap membantu mewujudkan ide digital Anda berupa website, aplikasi, atau sistem sesuai kebutuhan.</p>
-      <div class="actions">
-        <a href="https://wa.me/6285270966850" class="btn primary" target="_blank" rel="noopener">Konsultasi Gratis</a>
-        <a href="#services" class="btn">Lihat Layanan</a>
+  <!-- Navigasi -->
+  <nav>
+    <div class="wrap">
+      <a href="#home" class="brand">Ahmad Pauzi</a>
+      <button class="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="menu" id="menu">
+        <a href="#services">Layanan</a>
+        <a href="#why">Keunggulan</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#education">Pendidikan</a>
+        <a href="#contact">Kontak</a>
       </div>
     </div>
-  </div>
-</header>
+  </nav>
 
-<section class="block" id="services">
-  <div class="wrap">
-    <h2>Layanan yang Saya Tawarkan</h2>
-    <p class="sub">Solusi digital sesuai kebutuhan Anda</p>
-    <div class="grid">
-      <div class="card">
-        <span class="num">01</span>
-        <h3>Website Custom</h3>
-        <p>Website profil, company profile, landing page, portofolio, sekolah, toko online, dan lainnya.</p>
-      </div>
-      <div class="card">
-        <span class="num">02</span>
-        <h3>Toko Online Custom</h3>
-        <p>Website e-commerce dengan fitur lengkap yang mudah dikelola dan aman.</p>
-      </div>
-      <div class="card">
-        <span class="num">03</span>
-        <h3>Aplikasi Mobile Custom</h3>
-        <p>Aplikasi Android atau lintas platform sesuai kebutuhan dan konsep Anda.</p>
-      </div>
-      <div class="card">
-        <span class="num">04</span>
-        <h3>Sistem Informasi / Kasir</h3>
-        <p>Aplikasi untuk manajemen data, inventori, penjualan, atau operasional bisnis.</p>
-      </div>
-      <div class="card">
-        <span class="num">05</span>
-        <h3>Layanan Custom Lainnya</h3>
-        <p>Butuh solusi digital yang tidak ada di daftar? Bisa request sesuai kebutuhan.</p>
-      </div>
-      <div class="card cta">
-        <h3>Punya ide digital?</h3>
-        <p>Masih bingung mulai dari mana? Yuk, ngobrol dulu.</p>
-        <a href="https://wa.me/6285270966850" class="btn primary" target="_blank" rel="noopener">Hubungi Saya</a>
+  <!-- Profil utama -->
+  <header class="hero" id="home">
+    <div class="wrap">
+      <div class="photo"><img src="foto%20saya.jpeg" alt="Foto Ahmad Pauzi"></div>
+      <div class="hero-text">
+        <div class="eyebrow">Freelance Web &amp; App Developer</div>
+        <h1>Halo, Saya Ahmad Pauzi</h1>
+        <p class="lead">Saya seorang freelancer. Saya siap membantu mewujudkan ide digital Anda berupa website, aplikasi, atau sistem sesuai kebutuhan.</p>
+        <div class="actions">
+          <a href="https://wa.me/6285270966850" class="btn primary" target="_blank" rel="noopener">Konsultasi Gratis</a>
+          <a href="#services" class="btn">Lihat Layanan</a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="block alt" id="why">
-  <div class="wrap">
-    <h2>Kenapa Memilih Saya?</h2>
-    <p class="sub">Keunggulan yang Anda dapatkan</p>
-    <div class="grid">
-      <div class="card">
-        <span class="num">01</span>
-        <h3>Komunikasi Langsung</h3>
-        <p>Berdiskusi langsung dengan saya sebagai pembuatnya, tanpa perantara.</p>
-      </div>
-      <div class="card">
-        <span class="num">02</span>
-        <h3>Harga Terjangkau</h3>
-        <p>Biaya lebih hemat tanpa biaya operasional kantor atau agensi.</p>
-      </div>
-      <div class="card">
-        <span class="num">03</span>
-        <h3>Bisa Custom</h3>
-        <p>Tampilan dan fitur disesuaikan dengan kebutuhan Anda.</p>
-      </div>
-      <div class="card">
-        <span class="num">04</span>
-        <h3>Source Code Milik Anda</h3>
-        <p>Source code dan file project diserahkan sepenuhnya setelah selesai.</p>
-      </div>
-      <div class="card">
-        <span class="num">05</span>
-        <h3>Bisa Request</h3>
-        <p>Tidak terbatas pada layanan di atas, semua bisa dibicarakan.</p>
+  <!-- Layanan -->
+  <section class="block" id="services">
+    <div class="wrap">
+      <h2>Layanan yang Saya Tawarkan</h2>
+      <p class="sub">Solusi digital sesuai kebutuhan Anda</p>
+      <div class="grid">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Website Custom</h3>
+          <p>Website profil, company profile, landing page, portofolio, sekolah, toko online, dan lainnya.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Toko Online Custom</h3>
+          <p>Website e-commerce dengan fitur lengkap yang mudah dikelola dan aman.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Aplikasi Mobile Custom</h3>
+          <p>Aplikasi Android atau lintas platform sesuai kebutuhan dan konsep Anda.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Sistem Informasi / Kasir</h3>
+          <p>Aplikasi untuk manajemen data, inventori, penjualan, atau operasional bisnis.</p>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>Layanan Custom Lainnya</h3>
+          <p>Butuh solusi digital yang tidak ada di daftar? Bisa request sesuai kebutuhan.</p>
+        </div>
+        <div class="card cta">
+          <h3>Punya ide digital?</h3>
+          <p>Masih bingung mulai dari mana? Yuk, ngobrol dulu.</p>
+          <a href="https://wa.me/6285270966850" class="btn primary" target="_blank" rel="noopener">Hubungi Saya</a>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="block" id="experience">
-  <div class="wrap">
-    <h2>Pengalaman Kerja</h2>
-    <p class="sub">AMIK ITMI Medan · Medan, Sumatera Utara</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Asisten Laboratorium Komputer</h3>
-        <p>Membantu praktikum dan menjaga operasional lab komputer.</p>
-      </div>
-      <div class="card">
-        <h3>Staf Akademik</h3>
-        <p>Mengelola administrasi akademik dan mendukung kegiatan perkuliahan.</p>
-      </div>
-      <div class="card">
-        <h3>Pengelola Perpustakaan</h3>
-        <p>Mengelola koleksi buku dan melayani pemustaka.</p>
+  <!-- Keunggulan -->
+  <section class="block alt" id="why">
+    <div class="wrap">
+      <h2>Kenapa Memilih Saya?</h2>
+      <p class="sub">Keunggulan yang Anda dapatkan</p>
+      <div class="grid">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Komunikasi Langsung</h3>
+          <p>Berdiskusi langsung dengan saya sebagai pembuatnya, tanpa perantara.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Harga Terjangkau</h3>
+          <p>Biaya lebih hemat tanpa biaya operasional kantor atau agensi.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Bisa Custom</h3>
+          <p>Tampilan dan fitur disesuaikan dengan kebutuhan Anda.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Source Code Milik Anda</h3>
+          <p>Source code dan file project diserahkan sepenuhnya setelah selesai.</p>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>Bisa Request</h3>
+          <p>Tidak terbatas pada layanan di atas, semua bisa dibicarakan.</p>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="block alt" id="education">
-  <div class="wrap">
-    <h2>Riwayat Pendidikan</h2>
-    <p class="sub">Perjalanan pendidikan dari masa ke masa</p>
+  <!-- Pengalaman kerja -->
+  <section class="block" id="experience">
+    <div class="wrap">
+      <h2>Pengalaman Kerja</h2>
+      <p class="sub">AMIK ITMI Medan · Medan, Sumatera Utara</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Asisten Laboratorium Komputer</h3>
+          <p>Membantu praktikum dan menjaga operasional lab komputer.</p>
+        </div>
+        <div class="card">
+          <h3>Staf Akademik</h3>
+          <p>Mengelola administrasi akademik dan mendukung kegiatan perkuliahan.</p>
+        </div>
+        <div class="card">
+          <h3>Pengelola Perpustakaan</h3>
+          <p>Mengelola koleksi buku dan melayani pemustaka.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <div class="row">
-      <div class="year">2024 - Sekarang</div>
+  <!-- Riwayat pendidikan -->
+  <section class="block alt" id="education">
+    <div class="wrap">
+      <h2>Riwayat Pendidikan</h2>
+      <p class="sub">Perjalanan pendidikan dari masa ke masa</p>
+
+      <div class="row">
+        <div class="year">2024 - Sekarang</div>
+        <div>
+          <h3>Politeknik Ganesha Medan</h3>
+          <div class="major">D3 Manajemen Informatika</div>
+          <div class="desc">Mendalami pengembangan perangkat lunak, web, dan mobile.</div>
+          <div class="tags"><span>Pengembangan Web</span><span>Aplikasi Mobile</span><span>Cloud Computing</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="year">2021 - 2024</div>
+        <div>
+          <h3>Madrasah Aliyah (MA)</h3>
+          <div class="desc">Aktif mengikuti perlombaan di sekolah maupun di luar sekolah.</div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="year">2018 - 2021</div>
+        <div>
+          <h3>SMP Negeri 2 Kota Tanjungbalai</h3>
+          <div class="desc">Sekolah Menengah Pertama.</div>
+          <div class="tags"><span>Penghargaan Rajin Baca</span><span>Penghargaan dari Perpustakaan Sekolah</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="year">2012 - 2018</div>
+        <div>
+          <h3>SD Negeri 134417 Kota Tanjungbalai</h3>
+          <div class="desc">Sekolah Dasar.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak -->
+  <footer id="contact">
+    <div class="wrap">
+      <div>© 2026 Ahmad Pauzi</div>
       <div>
-        <h3>Politeknik Ganesha Medan</h3>
-        <div class="major">D3 Manajemen Informatika</div>
-        <div class="desc">Mendalami pengembangan perangkat lunak, web, dan mobile.</div>
-        <div class="tags"><span>Pengembangan Web</span><span>Aplikasi Mobile</span><span>Cloud Computing</span></div>
+        <a href="https://wa.me/6285270966850" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:ptrpauzi@gmail.com">Email</a>
+        <a href="https://instagram.com/zli.id" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
-    <div class="row">
-      <div class="year">2021 - 2024</div>
-      <div>
-        <h3>Madrasah Aliyah (MA)</h3>
-        <div class="desc">Aktif mengikuti perlombaan di sekolah maupun di luar sekolah.</div>
-      </div>
-    </div>
-    <div class="row">
-      <div class="year">2018 - 2021</div>
-      <div>
-        <h3>SMP Negeri 2 Kota Tanjungbalai</h3>
-        <div class="desc">Sekolah Menengah Pertama.</div>
-        <div class="tags"><span>Penghargaan Rajin Baca</span><span>Penghargaan dari Perpustakaan Sekolah</span></div>
-      </div>
-    </div>
-    <div class="row">
-      <div class="year">2012 - 2018</div>
-      <div>
-        <h3>SD Negeri 134417 Kota Tanjungbalai</h3>
-        <div class="desc">Sekolah Dasar.</div>
-      </div>
-    </div>
-  </div>
-</section>
+  </footer>
 
-<footer id="contact">
-  <div class="wrap">
-    <div>© 2026 Ahmad Pauzi</div>
-    <div>
-      <a href="https://wa.me/6285270966850" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="mailto:ptrpauzi@gmail.com">Email</a>
-      <a href="https://instagram.com/zli.id" target="_blank" rel="noopener">Instagram</a>
-    </div>
-  </div>
-</footer>
+  <!-- Tombol kembali ke atas -->
+  <a href="#home" class="to-top" aria-label="Kembali ke atas">&#8593;</a>
+
+  <script>
+    const burger = document.querySelector('.burger');
+    const menu = document.querySelector('.menu');
+    const toTop = document.querySelector('.to-top');
+
+    function setMenu(open) {
+      menu.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open);
+      burger.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+    }
+
+    burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+    menu.addEventListener('click', (e) => {
+      if (e.target.closest('a')) setMenu(false);
+    });
+
+    window.addEventListener('scroll', () => {
+      toTop.classList.toggle('show', window.scrollY > 300);
+    });
+  </script>
 
 </body>
 </html>
