@@ -103,6 +103,35 @@
     .to-top{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;justify-content:center;width:48px;height:48px;color:#fff;background:var(--accent);border-radius:50%;box-shadow:0 8px 20px rgba(0,0,0,.25);font-size:1.3rem;text-decoration:none;opacity:0;visibility:hidden;transition:.25s}
     .to-top.show{opacity:1;visibility:visible}
     footer{padding-bottom:88px}
+
+    /* ===== 12. Rata kanan kiri dan kerapian di semua layar ===== */
+    .lead,.card p,.desc,.sub{text-align:justify;text-justify:inter-word;hyphens:auto}
+    img{max-width:100%}
+    body{overflow-wrap:break-word}
+
+    @media (max-width:640px){
+      .wrap{padding:0 20px}
+      nav .wrap{flex-wrap:nowrap}
+      nav .menu{right:20px}
+      .hero .wrap{justify-items:center;text-align:center}
+      .hero .photo{width:200px;height:250px}
+      h1{font-size:clamp(1.7rem,8.5vw,2.1rem);letter-spacing:-.8px}
+      h2{font-size:1.55rem}
+      .lead{text-align:justify;text-align-last:center}
+      .actions{justify-content:center}
+      .eyebrow{font-size:.68rem;letter-spacing:1px}
+      .card{padding:22px}
+      footer{text-align:center}
+      footer .wrap{flex-direction:column;align-items:center}
+      footer a{margin:0 10px}
+    }
+
+    @media (max-width:360px){
+      .wrap{padding:0 16px}
+      .actions{flex-direction:column;align-self:stretch;width:100%}
+      .btn{text-align:center}
+      .eyebrow{font-size:.62rem;letter-spacing:.5px}
+    }
   </style>
 </head>
 <body>
